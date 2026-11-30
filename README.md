@@ -405,3 +405,9 @@ python 01_data/build_database.py
 - **Định nghĩa rủi ro:** Python, SQL và DAX đang dùng ngưỡng khác nhau. Hướng tiếp theo là gộp thành một risk score có trọng số.
 - **File kế toán `accounting_monthly_payout.csv`:** đang cộng dồn cả 2 tháng và tính theo dữ liệu tracking. Bảng chi trả theo từng tháng, dựa trên đơn đã được advertiser xác nhận, nằm trong file đối soát `monthly_reconciliation_<tháng>.xlsx`.
 - **Pipeline:** hiện xử lý lại toàn bộ dữ liệu mỗi lần chạy. Hướng tiếp theo là chạy theo lịch, chỉ xử lý phần dữ liệu mới (incremental), và gửi cảnh báo qua email/Slack.
+
+---
+
+## Phụ lục E. Tài liệu ôn phỏng vấn
+
+- [`docs/AP-TRIS_cheat_sheet.md`](docs/AP-TRIS_cheat_sheet.md): câu mở đầu, 10 con số cần thuộc, pitch 4–5 phút, câu hỏi bẫy thường gặp, ôn nhanh A/B test & cohort.
